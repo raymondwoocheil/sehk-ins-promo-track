@@ -292,8 +292,8 @@
         const r = orderRows[i]; if (r.length < colLen || colLen < 3) continue;
         
         const orderId = r[0].trim();                  // Column A
-        const rawVoucherField = r[colLen - 2].trim(); // Column H
-        const tStamp = r[colLen - 1].trim();          // Column I
+        const rawVoucherField = r[7].trim(); // Column H
+        const tStamp = r[8].trim();          // Column I
 
         window.cachedOrdersRawLines.push({ timestamp: tStamp, order_code: orderId });
 
